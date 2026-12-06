@@ -1,0 +1,30 @@
+ART-FLIZ services imagery — sourced 2026-12-06
+
+These images illustrate service categories. They are NOT photographs of ART-FLIZ projects.
+The real project photographs remain in /realizacje and the wall gallery.
+Local derivatives: WebP, maximum width 1400px, quality 85; CSS crops only.
+
+living.webp — EZcurtain Life
+https://unsplash.com/photos/cozy-living-room-with-neutral-tones-and-natural-light-srzKmNLovaQ
+Image: https://images.unsplash.com/photo-1754613389158-3b13a051a81a
+License: https://unsplash.com/license
+
+bathroom.webp — Ela De Pure (3D render, as labelled by Unsplash)
+https://unsplash.com/photos/modern-bathroom-with-stone-sink-wooden-cabinets-and-round-mirror-3E3OowQoPMY
+Image: https://images.unsplash.com/photo-1780928379023-22a188a13e8d
+License: https://unsplash.com/license
+
+tiles.webp — Peter Muniz
+https://unsplash.com/photos/modern-bathroom-with-stone-tile-and-recessed-lighting-MkOMgDhLpqU
+Image: https://images.unsplash.com/photo-1763485956292-6fb531f01b0c
+License: https://unsplash.com/license
+
+finishes.webp — Max Vakhtbovych
+https://www.pexels.com/photo/studio-apartment-with-modern-kitchen-zone-and-suspended-ceiling-7534545/
+Image: https://images.pexels.com/photos/7534545/pexels-photo-7534545.jpeg
+License: https://www.pexels.com/license/
+
+The linked source pages each state free use under the respective license.
+Unsplash permits free commercial use and modification; do not sell unmodified images or compile a competing library.
+Pexels permits free commercial website use and modification; do not imply endorsement, sell unaltered copies, redistribute as stock, or use as a trademark.
+No subscription or paid stock purchase was used. Attribution is not required by these licenses; contributors are recorded here.
