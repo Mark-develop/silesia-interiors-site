@@ -11,3 +11,7 @@ Author: Knauf Digital GmbH / Global Brand Management.
 Commons designation: PD-textlogo; trademark rights remain with the owner.
 
 Original SVG files retained. Grayscale presentation applied only in CSS.
+
+Flügger: https://www.flugger.com/wp-content/uploads/2024/10/Flugger_black.svg
+Rigips: https://www.rigips.pl/themes/custom/rigips_theme/images/logo.svg
+Both obtained from official manufacturer websites. Trademarks belong to their owners. No open copyright license claimed. Use of these materials confirmed by project owner.
