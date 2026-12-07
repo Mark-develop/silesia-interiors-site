@@ -1,0 +1,13 @@
+Materials used by ART-FLIZ: ATLAS and Knauf, confirmed by the project owner.
+Names identify materials used, not sponsorship or partnership.
+
+ATLAS: https://www.atlas.com.pl/wp-content/themes/atlas/images/logo.svg
+Source: official manufacturer website https://www.atlas.com.pl/
+Trademark belongs to its owner; no open copyright license claimed.
+
+Knauf: https://upload.wikimedia.org/wikipedia/commons/2/2c/KNAUF_Logo_2024.svg
+Source: https://commons.wikimedia.org/wiki/File:KNAUF_Logo_2024.svg
+Author: Knauf Digital GmbH / Global Brand Management.
+Commons designation: PD-textlogo; trademark rights remain with the owner.
+
+Original SVG files retained. Grayscale presentation applied only in CSS.
