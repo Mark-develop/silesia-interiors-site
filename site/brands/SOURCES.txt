@@ -15,3 +15,7 @@ Original SVG files retained. Grayscale presentation applied only in CSS.
 Flügger: https://www.flugger.com/wp-content/uploads/2024/10/Flugger_black.svg
 Rigips: https://www.rigips.pl/themes/custom/rigips_theme/images/logo.svg
 Both obtained from official manufacturer websites. Trademarks belong to their owners. No open copyright license claimed. Use of these materials confirmed by project owner.
+
+Ceresit: official Henkel image https://dm.henkel-dam.com/is/image/henkel/ceresit-logo_638x148 (WebP 480px).
+Mapei: https://commons.wikimedia.org/wiki/File:Mapei_logo.svg — author Mapei, PD-textlogo; trademark rights remain.
+Both added at explicit project owner request.
